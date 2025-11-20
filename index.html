@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AJD2F - Association Jeunesse Djeol en France</title>
+    <link rel="stylesheet" href="css/style.css"> <!-- LIEN VERS TON FICHIER CSS -->
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="img/logo-aj2d.png" alt="Logo AJD2F" style="height: 50px;">
+                <div class="logo-text">AJD2F</div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#accueil" class="active">Accueil</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#activites">Activités</a></li>
+                <li><a href="#pronote">Espace Élèves</a></li>
+                <li><a href="#inscription">Inscription</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="mobile-menu">☰</div>
+        </div>
+    </nav>
+
+    <!-- Section Hero -->
+    <section id="accueil" class="hero">
+        <div class="container">
+            <h1>Association AJD2F</h1>
+            <p>Accompagnement scolaire et activités éducatives pour les enfants et adolescents</p>
+            <a href="#inscription" class="btn btn-secondary">Inscrire mon enfant</a>
+            <a href="#pronote" class="btn">Espace Élèves</a>
+        </div>
+    </section>
+
+    <!-- Section À propos -->
+    <section id="apropos" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Notre Mission</h2>
+                    <p>L'Association Jeunesse Djeol en France (AJD2F) a pour mission de préserver la culture des jeunes Mauritaniens en France, en favorisant leur épanouissement et leur intégration.</p>
+                    <p>Pour atteindre cet objectif, l'AJD2F met en place diverses actions :</p>
+                    <ul>
+                        <li>Des activités bénévoles (culturelles, sportives, etc.) pour renforcer les liens communautaires et la transmission culturelle.</li>
+                        <li>Un soutien scolaire personnalisé pour aider les jeunes dans leur parcours éducatif et leur réussite.</li>
+                        <li>La célébration des jeunes diplômés pour valoriser leurs efforts et inspirer la réussite.</li>
+                        <li>Des œuvres caritatives en Mauritanie pour contribuer au développement local.</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder" style="width:100%; height:400px; background-color:var(--gray); border-radius:10px; display:flex; align-items:center; justify-content:center; color:white; font-weight:bold;">Image de l'équipe AJD2F</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Activités -->
+    <section id="activites" class="activities">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nos Activités</h2>
+                <p>Découvrez toutes nos activités éducatives et ludiques pour les enfants</p>
+            </div>
+            <div class="activities-grid">
+                <div class="activity-card">
+                    <img src="soutien-scolaire.jpg" alt="Soutien Scolaire" class="activity-img">
+                    <div class="activity-content">
+                        <h3>Soutien Scolaire</h3>
+                        <p>Aide aux devoirs et cours de soutien dans toutes les matières pour les élèves du primaire au lycée.</p>
+                    </div>
+                </div>
+                <div class="activity-card">
+                    <img src="creatif.jpg" alt="Ateliers Créatifs" class="activity-img">
+                    <div class="activity-content">
+                        <h3>Ateliers Créatifs</h3>
+                        <p>Dessin, peinture, poterie et autres activités artistiques pour développer la créativité des enfants.</p>
+                    </div>
+                </div>
+                <div class="activity-card">
+                    <img src="sport.jpg" alt="Activités Sportives" class="activity-img">
+                    <div class="activity-content">
+                        <h3>Activités Sportives</h3>
+                        <p>Football, basketball, danse et autres sports pour favoriser l'activité physique et l'esprit d'équipe.</p>
+                    </div>
+                </div>
+                <div class="activity-card">
+                    <img src="culture.jpg" alt="Sorties Culturelles" class="activity-img">
+                    <div class="activity-content">
+                        <h3>Sorties Culturelles</h3>
+                        <p>Visites de musées, théâtre, cinéma et autres activités culturelles pour éveiller la curiosité.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Pronote -->
+    <section id="pronote" class="pronote-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Espace Élèves - Soutien Scolaire</h2>
+                <p>Accédez à votre espace personnel pour le suivi scolaire</p>
+            </div>
+            <div class="pronote-container">
+                <div class="pronote-login">
+                    <h3>Connexion</h3>
+                    <form id="loginForm">
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Nom d'utilisateur" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="password" class="form-control" placeholder="Mot de passe" required>
+                        </div>
+                        <div class="form-options">
+                            <div class="remember-me">
+                                <input type="checkbox" id="remember">
+                                <label for="remember">Se souvenir de moi</label>
+                            </div>
+                            <a href="#" class="forgot-password">Mot de passe oublié ?</a>
+                        </div>
+                        <button type="submit" class="btn btn-accent" style="width:100%;">Se connecter</button>
+                    </form>
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <div class="feature-icon">📝</div>
+                            <div>
+                                <h4>Devoirs</h4>
+                                <p>Consultez vos devoirs et exercices</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">📊</div>
+                            <div>
+                                <h4>Notes</h4>
+                                <p>Accédez à vos résultats</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">📅</div>
+                            <div>
+                                <h4>Emploi du temps</h4>
+                                <p>Visualisez votre planning</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">✉️</div>
+                            <div>
+                                <h4>Messagerie</h4>
+                                <p>Échangez avec vos professeurs</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="pronote-info">
+                    <h3>Plateforme de Soutien Scolaire</h3>
+                    <p>Notre espace en ligne permet aux élèves de suivre leur progression, consulter leurs devoirs et communiquer avec leurs enseignants.</p>
+                    <p>Les parents peuvent également accéder à un espace dédié pour suivre le travail et les résultats de leur enfant.</p>
+                    <div class="feature-item">
+                        <div class="feature-icon">👨‍🎓</div>
+                        <div>
+                            <h4>Pour les élèves</h4>
+                            <p>Accédez à vos ressources pédagogiques, devoirs et emploi du temps.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">👨‍👩‍👧‍👦</div>
+                        <div>
+                            <h4>Pour les parents</h4>
+                            <p>Suivez la progression de votre enfant et communiquez avec l'équipe pédagogique.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🧑‍🏫</div>
+                        <div>
+                            <h4>Pour les enseignants</h4>
+                            <p>Gérez vos classes, publiez des ressources et suivez la progression des élèves.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Inscription -->
+    <section id="inscription" class="registration">
+        <div class="container">
+            <div class="section-header">
+                <h2>Inscription aux Activités</h2>
+                <p>Inscrivez votre enfant à nos activités et au soutien scolaire</p>
+            </div>
+            <div class="registration-form">
+                <form id="registrationForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Nom de l'enfant *</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Prénom de l'enfant *</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Date de naissance *</label>
+                            <input type="date" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Classe *</label>
+                            <select class="form-control" required>
+                                <option value="">Sélectionnez</option>
+                                <option value="cp">CP</option>
+                                <option value="ce1">CE1</option>
+                                <option value="ce2">CE2</option>
+                                <option value="cm1">CM1</option>
+                                <option value="cm2">CM2</option>
+                                <option value="6e">6ème</option>
+                                <option value="5e">5ème</option>
+                                <option value="4e">4ème</option>
+                                <option value="3e">3ème</option>
+                                <option value="2nde">Seconde</option>
+                                <option value="1ere">Première</option>
+                                <option value="term">Terminale</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Activités souhaitées *</label>
+                        <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px;">
+                            <label style="display: flex; align-items: center;">
+                                <input type="checkbox" style="margin-right: 5px;"> Soutien scolaire
+                            </label>
+                            <label style="display: flex; align-items: center;">
+                                <input type="checkbox" style="margin-right: 5px;"> Ateliers créatifs
+                            </label>
+                            <label style="display: flex; align-items: center;">
+                                <input type="checkbox" style="margin-right: 5px;"> Activités sportives
+                            </label>
+                            <label style="display: flex; align-items: center;">
+                                <input type="checkbox" style="margin-right: 5px;"> Sorties culturelles
+                            </label>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Nom du parent *</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Prénom du parent *</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Email *</label>
+                            <input type="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Téléphone *</label>
+                            <input type="tel" class="form-control" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Adresse</label>
+                        <input type="text" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label>Message (optionnel)</label>
+                        <textarea class="form-control" placeholder="Informations complémentaires..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-secondary" style="width:100%;">Envoyer l'inscription</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contactez-nous</h2>
+                <p>N'hésitez pas à nous contacter pour plus d'informations</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h3>Adresse</h3>
+                            <p>123 Rue de l'Éducation<br>75000 Paris, France</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h3>Téléphone</h3>
+                            <p>01 23 45 67 89</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>contact@ajd2f.fr</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🕒</div>
+                        <div>
+                            <h3>Horaires d'ouverture</h3>
+                            <p>Lundi - Vendredi: 9h-18h<br>Samedi: 9h-12h</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Votre email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Sujet" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" placeholder="Votre message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Envoyer le message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">AJD2F</div>
+                    <p>Association Jeunesse Djeol en France - Accompagnement scolaire et activités éducatives pour les enfants et adolescents.</p>
+                    <div class="social-links">
+                        <a href="#">FB</a>
+                        <a href="#">IG</a>
+                        <a href="#">TW</a>
+                        <a href="#">YT</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Liens rapides</h3>
+                    <ul class="footer-links">
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#apropos">À propos</a></li>
+                        <li><a href="#activites">Activités</a></li>
+                        <li><a href="#pronote">Espace Élèves</a></li>
+                        <li><a href="#inscription">Inscription</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Nos activités</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Soutien scolaire</a></li>
+                        <li><a href="#">Ateliers créatifs</a></li>
+                        <li><a href="#">Activités sportives</a></li>
+                        <li><a href="#">Sorties culturelles</a></li>
+                        <li><a href="#">Stages vacances</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <ul class="footer-links">
+                        <li>📍 123 Rue de l'Éducation, 75000 Paris</li>
+                        <li>📞 01 23 45 67 89</li>
+                        <li>📧 contact@aj2df.fr</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2023 AJD2F - Tous droits réservés
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal de confirmation -->
+    <div id="confirmationModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3>Inscription envoyée !</h3>
+            <p>Votre demande d'inscription a bien été reçue. Nous vous contacterons dans les plus brefs délais.</p>
+            <button class="btn" id="closeModalBtn">Fermer</button>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script> <!-- LIEN VERS TON FICHIER JAVASCRIPT -->
+</body>
+</html>
